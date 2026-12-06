@@ -2,7 +2,7 @@
 
 *Every account lands in a segment, even the ones with nothing on file.*
 
-[SQL · Easy · on DataDriven](https://datadriven.io/problems/everyone_counts)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/everyone_counts)
 
 ## How it went
 
