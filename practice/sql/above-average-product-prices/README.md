@@ -2,7 +2,7 @@
 
 *Some products cost more than they should.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/above_average_product_prices)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/above_average_product_prices)
 
 ## How it went
 
