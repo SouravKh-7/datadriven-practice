@@ -2,7 +2,7 @@
 
 *Anyone can create an account. Fewer actually return.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/beyond_the_signup)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/beyond_the_signup)
 
 ## How it went
 
