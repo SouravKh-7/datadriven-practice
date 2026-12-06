@@ -2,7 +2,7 @@
 
 *Certain words trigger an investigation.*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_words_that_page_us)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_words_that_page_us)
 
 ## How it went
 
