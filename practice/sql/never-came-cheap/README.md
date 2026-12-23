@@ -1,8 +1,8 @@
-# Above Average Product Prices
+# Never Came Cheap
 
-*Some products cost more than they should.*
+*It was expensive even on sale*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/above_average_product_prices)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/never_came_cheap)
 
 ## How it went
 
