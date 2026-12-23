@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sheer_frost_1850), committ
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-08-26 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-08-07 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-08-07 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-08-07 |
 | [Everyone Counts](./practice/sql/everyone-counts) | SQL | Medium | 2026-08-06 |
 | [Beyond the Signup](./practice/sql/beyond-the-signup) | SQL | Hard | 2026-07-28 |
