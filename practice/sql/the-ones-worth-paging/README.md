@@ -1,6 +1,6 @@
 # The Ones Worth Paging
 
-*Three levels wake someone up at night. Tally each one.*
+*Good news can wait until morning*
 
 [SQL · Easy · on DataDriven](https://datadriven.io/problems/the_ones_worth_paging)
 
