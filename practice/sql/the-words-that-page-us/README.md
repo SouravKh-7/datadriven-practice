@@ -1,6 +1,6 @@
 # The Words That Page Us
 
-*Certain words trigger an investigation.*
+*The chat knew about the outage*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/the_words_that_page_us)
 
