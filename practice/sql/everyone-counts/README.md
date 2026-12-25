@@ -1,6 +1,6 @@
 # Everyone Counts
 
-*Every account lands in a segment, even the ones with nothing on file.*
+*Ask their age and hear crickets*
 
 [SQL · Medium · on DataDriven](https://datadriven.io/problems/everyone_counts)
 
