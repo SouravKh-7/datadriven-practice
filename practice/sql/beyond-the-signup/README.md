@@ -1,6 +1,6 @@
 # Beyond the Signup
 
-*Anyone can create an account. Fewer actually return.*
+*Joining was the easy part*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/beyond_the_signup)
 
